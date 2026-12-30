@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meeks Delivery — Store Runs & Local Drop-Offs</title>
+  <style>
+    :root {
+      --navy: #0b192c;
+      --navy-light: #132743;
+      --green: #10b981;
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--navy);
+      color: var(--text-light);
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 24px 0 32px;
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      object-fit: contain;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .tagline {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 500px;
+      margin: 0 auto 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.15);
+      color: var(--green);
+      border: 1px solid var(--green);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .step-card {
+      background: var(--navy-light);
+      padding: 18px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .step-num {
+      color: var(--green);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .step-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .step-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .form-wrapper {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    iframe {
+      width: 100%;
+      height: 780px;
+      border: none;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="image_717633ed.jpg" alt="Meeks Delivery Logo" />
+      <h1>Meeks Delivery</h1>
+      <p class="tagline">Out of toilet paper, need a quick store run, or have something that needs delivering? Tell us what you need and we’ll pick it up and drop it right at your door.</p>
+      <span class="badge">Store Runs & Local Drop-Offs • Flat Delivery Fee</span>
+    </header>
+
+    <section class="steps">
+      <div class="step-card">
+        <div class="step-num">Step 1</div>
+        <h3>Tell Us What You Need</h3>
+        <p>Enter your store shopping list or pickup/drop-off details and address below.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 2</div>
+        <h3>We Grab or Pick It Up</h3>
+        <p>We shop your items (and text a photo of the receipt) or pick up your package right away.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Step 3</div>
+        <h3>Doorstep Drop</h3>
+        <p>Send e-Transfer for the store receipt + flat delivery fee and it’s at your door.</p>
+      </div>
+    </section>
+
+    <section class="form-wrapper">
+      <!-- Replace the src URL below with your Google Form embed link -->
+      <iframe src="YOUR_GOOGLE_FORM_EMBED_URL_HERE" loading="lazy">Loading order form…</iframe>
+    </section>
+
+    <footer>
+      <p>© 2026 Meeks Delivery • Fast Local Errands & Deliveries</p>
+    </footer>
+  </div>
+</body>
+</html>
